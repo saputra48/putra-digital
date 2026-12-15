@@ -1,104 +1,62 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#071a35">
-<meta name="description" content="PUTRA DIGITAL - Jasa edit foto, desain poster, dan kebutuhan digital.">
 <title>PUTRA DIGITAL | Jasa Edit Foto</title>
+<meta name="description" content="PUTRA DIGITAL menyediakan jasa edit foto, peningkatan kualitas HD, hapus background, dan desain poster.">
 <style>
-:root{--navy:#071a35;--blue:#1769e0;--sky:#eaf3ff;--ink:#17243a;--muted:#637087;--white:#fff}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f5f8fc;color:var(--ink);line-height:1.6}
-a{color:inherit;text-decoration:none}
-.wrap{width:min(1100px,92%);margin:auto}
-header{background:var(--navy);color:white;padding:16px 0;position:sticky;top:0;z-index:5}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
-.logo{font-weight:900;font-size:20px;letter-spacing:1px}.logo span{color:#68a5ff}
-nav{display:flex;gap:20px;font-size:14px}
-nav a:hover{color:#9dc5ff}
-.hero{background:linear-gradient(135deg,#071a35,#123d78);color:white;padding:70px 0 64px}
-.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
-.eyebrow{color:#9dc5ff;font-weight:bold;letter-spacing:2px;font-size:12px}
-h1{font-size:clamp(34px,6vw,58px);line-height:1.08;margin:12px 0}
-.hero p{color:#d8e5f8;max-width:600px}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
-.btn{display:inline-block;padding:12px 20px;border-radius:12px;font-weight:bold;background:var(--blue);color:white;border:0;cursor:pointer}
-.btn.light{background:white;color:var(--navy)}
-.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:22px;padding:26px;text-align:center}
-.hero-icon{font-size:72px}.hero-card strong{font-size:21px}
-section{padding:56px 0}
-.section-head{text-align:center;margin-bottom:28px}
-.section-head h2{font-size:30px;margin:0 0 6px;color:var(--navy)}
-.section-head p{color:var(--muted);margin:0}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.card{background:white;border:1px solid #e2e9f2;border-radius:16px;padding:22px;box-shadow:0 8px 24px rgba(15,40,75,.05)}
-.card h3{margin:8px 0;color:var(--navy)}.card p{color:var(--muted);font-size:14px;margin:0}
-.price{font-size:23px;color:var(--blue);font-weight:900;margin:12px 0}
-.sample{height:150px;border-radius:12px;background:linear-gradient(135deg,#dceaff,#8ebaff);display:grid;place-items:center;font-size:48px}
-.gallery-note{background:var(--sky);padding:18px;border-radius:14px;color:#25466f;text-align:center;margin-top:18px}
-.upload-box{max-width:650px;margin:auto;background:white;border:1px dashed #9bb7db;border-radius:18px;padding:24px;text-align:center}
-input[type=file]{max-width:100%;margin:16px 0}
-.preview{max-width:100%;max-height:260px;display:none;margin:16px auto;border-radius:12px}
-.contact{background:var(--navy);color:white;text-align:center}
-.contact p{color:#d8e5f8}
-footer{padding:22px;text-align:center;color:#718096;font-size:13px}
-@media(max-width:720px){nav{gap:10px;font-size:12px}.hero-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.hero{padding:48px 0}}
+:root{--navy:#071a35;--blue:#1769e0;--sky:#eaf2ff;--ink:#14233b;--muted:#64748b;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:#f7f9fd;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{background:rgba(7,26,53,.97);color:white;position:sticky;top:0;z-index:10;box-shadow:0 5px 24px #06152b22}
+.nav{display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:20px}.brand{font-weight:900;letter-spacing:1px;font-size:1.15rem}.brand span{color:#65a4ff}
+nav{display:flex;gap:24px;font-size:.92rem;color:#e4edff}nav a:hover{color:#8ebcff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--blue);color:white;padding:12px 19px;border-radius:12px;font-weight:750;border:0;cursor:pointer;box-shadow:0 8px 20px #1769e033}.btn:hover{background:#0d55bd}.btn.light{background:white;color:var(--navy)}.btn.outline{background:transparent;border:1px solid #b9d1f7;color:var(--blue);box-shadow:none}
+.hero{background:radial-gradient(circle at 80% 25%,#1e65bf 0,transparent 30%),linear-gradient(120deg,#071a35,#0c2c58);color:white;padding:78px 0 86px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:44px;align-items:center}.eyebrow{color:#9cc4ff;font-weight:800;text-transform:uppercase;letter-spacing:2px;font-size:.78rem}.hero h1{font-size:clamp(2.5rem,6vw,4.6rem);line-height:1.06;margin:15px 0}.hero h1 span{color:#77b2ff}.hero p{color:#d6e5ff;max-width:570px;font-size:1.08rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.mock{background:#fff;border:8px solid #ffffff22;border-radius:26px;padding:18px;box-shadow:0 24px 70px #0005;transform:rotate(1deg);color:var(--ink)}
+.mock-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;font-weight:800}.photo-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.photo{height:190px;border-radius:15px;display:flex;align-items:end;padding:12px;color:white;font-weight:800;background:linear-gradient(145deg,#91c5ff,#244e91 55%,#101c35);position:relative;overflow:hidden}.photo:before{content:"";position:absolute;width:95px;height:130px;border-radius:50% 50% 35% 35%;background:#f3c5a0;left:50%;top:24px;transform:translateX(-50%);box-shadow:0 -23px 0 -5px #17233b}.photo:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent,#0008)}.photo b{position:relative;z-index:1}.photo.alt{background:linear-gradient(145deg,#f7c8a0,#c05b45 55%,#4a2637)}.mock small{display:block;color:var(--muted);margin-top:12px}
+section{padding:70px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 34px}.section-head h2{font-size:clamp(1.8rem,4vw,2.5rem);line-height:1.15;margin:8px 0}.section-head p{color:var(--muted);margin:0}.kicker{color:var(--blue);font-size:.78rem;font-weight:900;letter-spacing:1.8px;text-transform:uppercase}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid #e6ebf3;border-radius:18px;padding:24px;box-shadow:0 8px 25px #10284b08}.ico{width:46px;height:46px;display:grid;place-items:center;background:var(--sky);border-radius:13px;font-size:1.4rem}.card h3{margin:15px 0 6px}.card p{color:var(--muted);margin:0;font-size:.95rem}
+.gallery{background:#eef4fc}.samples{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.sample{border-radius:18px;overflow:hidden;background:white;box-shadow:0 8px 25px #10284b0b}.sample-art{height:190px;display:grid;place-items:center;color:white;font-size:1.25rem;font-weight:900;letter-spacing:1px;text-shadow:0 2px 8px #0006}.art1{background:linear-gradient(135deg,#152e59,#74b5ff)}.art2{background:linear-gradient(135deg,#f5b77c,#9e4960)}.art3{background:linear-gradient(135deg,#182d37,#64a7a1)}.sample p{padding:13px 16px;margin:0;font-weight:750}.sample small{display:block;color:var(--muted);font-weight:500}
+.price-note{text-align:center;color:var(--muted);margin-top:18px}.order{background:linear-gradient(120deg,#071a35,#0d3973);color:white}.order .section-head p{color:#d0e1fa}.formbox{max-width:760px;margin:auto;background:white;color:var(--ink);padding:26px;border-radius:20px;box-shadow:0 20px 60px #0003}
+form{display:grid;grid-template-columns:1fr 1fr;gap:15px}label{font-weight:750;font-size:.9rem}input,select,textarea{width:100%;margin-top:6px;padding:12px 13px;border:1px solid #d6dfeb;border-radius:10px;font:inherit;color:var(--ink);background:#fff}textarea{min-height:105px;resize:vertical}.full{grid-column:1/-1}.preview{display:none;max-width:180px;max-height:180px;border-radius:12px;margin-top:10px;object-fit:cover}.hint{font-size:.82rem;color:var(--muted);font-weight:400}.faq{max-width:780px;margin:auto}.faq details{background:white;border:1px solid #e6ebf3;border-radius:13px;padding:16px 19px;margin:10px 0}.faq summary{font-weight:800;cursor:pointer}.faq p{color:var(--muted);margin-bottom:0}
+footer{background:#06152b;color:#d3e1f5;padding:30px 0}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.foot strong{color:white}.wa-float{position:fixed;right:18px;bottom:18px;z-index:20;border-radius:50px;padding:13px 18px;background:#16a765;color:white;font-weight:850;box-shadow:0 8px 25px #0003}
+@media(max-width:760px){nav{display:none}.hero{padding:55px 0}.hero-grid{grid-template-columns:1fr}.mock{max-width:500px}.cards,.samples{grid-template-columns:1fr 1fr}.photo{height:155px}form{grid-template-columns:1fr}.full{grid-column:auto}section{padding:55px 0}}
+@media(max-width:480px){.cards,.samples{grid-template-columns:1fr}.hero h1{font-size:2.7rem}.mock{padding:12px}.photo{height:175px}.formbox{padding:18px}}
 </style>
 </head>
 <body>
-<header><div class="wrap nav">
-<a class="logo" href="#">PUTRA <span>DIGITAL</span></a>
-<nav><a href="#layanan">Layanan</a><a href="#harga">Harga</a><a href="#galeri">Galeri</a><a href="#kontak">Kontak</a></nav>
-</div></header>
+<header><div class="wrap nav"><a class="brand" href="#">PUTRA <span>DIGITAL</span></a><nav><a href="#layanan">Layanan</a><a href="#galeri">Galeri</a><a href="#harga">Harga</a><a href="#pesan">Pesan</a></nav><a class="btn" href="#pesan">Pesan Edit Foto</a></div></header>
 <main>
-<section class="hero"><div class="wrap hero-grid">
-<div><div class="eyebrow">JASA DIGITAL & KREATIF</div>
-<h1>Bikin Foto Lebih Menarik bersama PUTRA DIGITAL</h1>
-<p>Melayani edit foto, desain poster, dan kebutuhan desain digital dengan proses pemesanan yang mudah.</p>
-<div class="actions"><a class="btn" href="https://wa.me/628214310995?text=Halo%20PUTRA%20DIGITAL%2C%20saya%20ingin%20bertanya%20tentang%20jasa.">Pesan lewat WhatsApp</a><a class="btn light" href="#layanan">Lihat layanan</a></div>
-</div>
-<div class="hero-card"><div class="hero-icon">📸</div><strong>Kreatif • Rapi • Praktis</strong><p>Solusi desain digital untuk kebutuhanmu.</p></div>
-</div></section>
-<section id="layanan"><div class="wrap">
-<div class="section-head"><h2>Layanan Kami</h2><p>Pilih layanan yang kamu butuhkan.</p></div>
-<div class="cards">
-<article class="card"><div class="sample">🖼️</div><h3>Edit Foto</h3><p>Perapian foto, peningkatan kualitas, dan edit sesuai permintaan.</p></article>
-<article class="card"><div class="sample">🎨</div><h3>Desain Poster</h3><p>Poster promosi, ucapan, dan konten media sosial.</p></article>
-<article class="card"><div class="sample">✨</div><h3>Desain Digital</h3><p>Desain sederhana untuk kebutuhan pribadi maupun usaha.</p></article>
+<section class="hero"><div class="wrap hero-grid"><div><div class="eyebrow">Jasa edit foto • Cepat • Praktis</div><h1>Bikin fotomu jadi <span>lebih menarik.</span></h1><p>Butuh foto lebih jernih, background rapi, atau desain yang menarik? PUTRA DIGITAL siap membantu kebutuhan edit fotomu.</p><div class="actions"><a class="btn light" href="#pesan">Mulai Pesan →</a><a class="btn outline" href="#layanan" style="color:white;border-color:#8abaff">Lihat Layanan</a><a class="btn" href="https://whatsapp.com/channel/0029Vb9O1qUFCCoMgQCDmm1U" target="_blank" rel="noopener" style="background:#16a765">Ikuti Saluran WhatsApp</a></div></div><div class="mock"><div class="mock-top"><span>PHOTO EDITING</span><span style="color:#1769e0">PUTRA DIGITAL</span></div><div class="photo-grid"><div class="photo"><b>EDIT FOTO</b></div><div class="photo alt"><b>HASIL RAPI</b></div></div><small>Contoh ilustrasi tampilan layanan — bukan hasil pelanggan.</small></div></div></section>
+<section id="layanan"><div class="wrap"><div class="section-head"><div class="kicker">Layanan kami</div><h2>Edit sesuai kebutuhanmu</h2><p>Pilih layanan yang kamu perlukan. Kirim foto dan jelaskan hasil yang diinginkan.</p></div><div class="cards">
+<div class="card"><div class="ico">✨</div><h3>Tingkatkan kualitas HD</h3><p>Membantu foto terlihat lebih jelas dan rapi.</p></div>
+<div class="card"><div class="ico">🖼️</div><h3>Hapus / ganti background</h3><p>Rapikan latar belakang atau ganti dengan pilihanmu.</p></div>
+<div class="card"><div class="ico">🧹</div><h3>Hapus objek</h3><p>Menghilangkan objek yang mengganggu jika memungkinkan.</p></div>
+<div class="card"><div class="ico">🎨</div><h3>Warna & pencahayaan</h3><p>Sesuaikan warna, cahaya, dan nuansa foto.</p></div>
+<div class="card"><div class="ico">📸</div><h3>Retouch ringan</h3><p>Perapian foto secara natural sesuai permintaan.</p></div>
+<div class="card"><div class="ico">🪄</div><h3>Poster & desain</h3><p>Buat visual promosi atau konten media sosial.</p></div>
 </div></div></section>
-<section id="harga" style="background:#edf3fa"><div class="wrap">
-<div class="section-head"><h2>Daftar Harga</h2><p>Harga awal, bisa disesuaikan dengan tingkat kesulitan.</p></div>
-<div class="cards">
-<article class="card"><h3>Edit foto sederhana</h3><div class="price">Mulai Rp5.000</div><p>Harga akhir dikonfirmasi sebelum pengerjaan.</p></article>
-<article class="card"><h3>Desain poster</h3><div class="price">Mulai Rp10.000</div><p>Termasuk satu desain sesuai brief.</p></article>
-<article class="card"><h3>Desain khusus</h3><div class="price">Tanya dulu</div><p>Hubungi kami untuk kebutuhan khusus.</p></article>
-</div></div></section>
-<section id="galeri"><div class="wrap">
-<div class="section-head"><h2>Pratinjau Foto</h2><p>Pilih foto dari perangkat untuk melihat pratinjau di halaman ini.</p></div>
-<div class="upload-box"><strong>Pilih foto kamu</strong><br><input id="photo" type="file" accept="image/*"><img id="preview" class="preview" alt="Pratinjau foto pilihan"><p id="filetext" style="color:#637087;font-size:13px">Foto hanya ditampilkan di perangkat ini, belum terkirim kepada kami.</p></div>
-<div class="gallery-note">Untuk memesan, kirim foto dan detail permintaan melalui WhatsApp.</div>
-</div></section>
-<section class="contact" id="kontak"><div class="wrap">
-<div class="section-head"><h2 style="color:white">Siap Memesan?</h2><p>Hubungi PUTRA DIGITAL untuk bertanya dan konfirmasi harga.</p></div>
-<a class="btn" href="https://wa.me/628214310995?text=Halo%20PUTRA%20DIGITAL%2C%20saya%20ingin%20memesan%20jasa.">Chat WhatsApp 0821-4310-995</a>
-</div></section>
+<section class="gallery" id="galeri"><div class="wrap"><div class="section-head"><div class="kicker">Galeri</div><h2>Contoh kategori edit</h2><p>Bagian ini bisa diganti dengan foto sebelum dan sesudah hasil pekerjaanmu sendiri.</p></div><div class="samples"><div class="sample"><div class="sample-art art1">FOTO HD</div><p>Peningkatan kualitas <small>Contoh ilustrasi</small></p></div><div class="sample"><div class="sample-art art2">BACKGROUND</div><p>Ganti latar foto <small>Contoh ilustrasi</small></p></div><div class="sample"><div class="sample-art art3">DESAIN</div><p>Desain kreatif <small>Contoh ilustrasi</small></p></div></div></div></section>
+<section id="harga"><div class="wrap"><div class="section-head"><div class="kicker">Harga</div><h2>Harga menyesuaikan kebutuhan</h2><p>Setiap foto memiliki tingkat kesulitan berbeda. Hubungi kami untuk mendapatkan estimasi harga sebelum pengerjaan.</p></div><div class="cards"><div class="card"><div class="ico">💡</div><h3>Edit sederhana</h3><p>Penyesuaian warna, cahaya, dan perapian ringan.</p></div><div class="card"><div class="ico">✂️</div><h3>Edit menengah</h3><p>Hapus background atau objek tertentu.</p></div><div class="card"><div class="ico">🚀</div><h3>Edit khusus</h3><p>Komposit, desain poster, atau permintaan khusus.</p></div></div><p class="price-note">Harga dan waktu pengerjaan dikonfirmasi terlebih dahulu melalui WhatsApp.</p></div></section>
+<section class="order" id="pesan"><div class="wrap"><div class="section-head"><div class="kicker" style="color:#9cc4ff">Pemesanan</div><h2>Kirim permintaan edit foto</h2><p>Isi detail di bawah. Foto hanya ditampilkan sebagai pratinjau di perangkatmu; tidak diunggah atau disimpan oleh website ini.</p></div><div class="formbox"><form id="orderForm">
+<div><label for="nama">Nama</label><input id="nama" required placeholder="Nama kamu"></div>
+<div><label for="layananPilih">Jenis layanan</label><select id="layananPilih" required><option value="">Pilih layanan</option><option>Edit foto HD</option><option>Hapus background</option><option>Ganti background</option><option>Hapus objek</option><option>Warna & pencahayaan</option><option>Retouch ringan</option><option>Poster / desain</option><option>Lainnya</option></select></div>
+<div class="full"><label for="catatan">Catatan permintaan</label><textarea id="catatan" placeholder="Ceritakan edit yang kamu inginkan..."></textarea></div>
+<div class="full"><label for="foto">Pilih foto (opsional)</label><input id="foto" type="file" accept="image/*"><img id="preview" class="preview" alt="Pratinjau foto pilihan"><div class="hint">Foto tidak dikirim otomatis. Lampirkan sendiri saat mengirim pesan WhatsApp.</div></div>
+<div class="full"><button class="btn" type="submit">Lanjutkan ke WhatsApp →</button></div>
+</form></div></div></section>
+<section><div class="wrap"><div class="section-head"><div class="kicker">FAQ</div><h2>Pertanyaan umum</h2></div><div class="faq"><details><summary>Bagaimana cara memesan?</summary><p>Isi formulir, lalu lanjutkan ke WhatsApp untuk mengirim detail pesanan.</p></details><details><summary>Berapa lama proses edit?</summary><p>Waktu pengerjaan bergantung pada jenis dan tingkat kesulitan edit. Konfirmasi terlebih dahulu melalui WhatsApp.</p></details><details><summary>Apakah harga sudah tetap?</summary><p>Belum. Harga dikonfirmasi setelah kebutuhan dan foto diperiksa.</p></details></div></div></section>
 </main>
-<footer>© 2026 PUTRA DIGITAL. Terima kasih telah berkunjung.</footer>
+<footer><div class="wrap foot"><div><strong>PUTRA DIGITAL</strong><br><span>Jasa Edit Foto</span></div><div>Hubungi: <strong>08214310995</strong><br><a href="https://whatsapp.com/channel/0029Vb9O1qUFCCoMgQCDmm1U" target="_blank" rel="noopener" style="color:#9cc4ff;text-decoration:underline">Ikuti Saluran WhatsApp PUTRA DIGITAL</a><br><span>© <span id="year"></span> PUTRA DIGITAL</span></div></div></footer>
+<a class="wa-float" href="https://wa.me/628214310995?text=Halo%20PUTRA%20DIGITAL%2C%20saya%20ingin%20bertanya%20tentang%20jasa%20edit%20foto." target="_blank" rel="noopener">WhatsApp</a>
 <script>
-const input=document.getElementById('photo');
-const preview=document.getElementById('preview');
-const filetext=document.getElementById('filetext');
-let currentUrl='';
-input.addEventListener('change',function(){
- if(currentUrl) URL.revokeObjectURL(currentUrl);
- const file=this.files && this.files[0];
- if(!file){preview.style.display='none';filetext.textContent='Foto hanya ditampilkan di perangkat ini, belum terkirim kepada kami.';return;}
- currentUrl=URL.createObjectURL(file);
- preview.src=currentUrl;preview.style.display='block';
- filetext.textContent='Pratinjau: '+file.name+'. Untuk mengirim foto, lampirkan melalui WhatsApp.';
-});
+const fileInput=document.getElementById('foto'),preview=document.getElementById('preview');
+fileInput.addEventListener('change',()=>{const f=fileInput.files[0];if(!f){preview.style.display='none';return;}const reader=new FileReader();reader.onload=()=>{preview.src=reader.result;preview.style.display='block'};reader.readAsDataURL(f)});
+document.getElementById('orderForm').addEventListener('submit',e=>{e.preventDefault();const nama=document.getElementById('nama').value.trim();const layanan=document.getElementById('layananPilih').value;const catatan=document.getElementById('catatan').value.trim();const foto=fileInput.files[0];const msg=`Halo PUTRA DIGITAL, saya ingin memesan jasa edit foto.%0A%0ANama: ${encodeURIComponent(nama)}%0ALayanan: ${encodeURIComponent(layanan)}%0ACatatan: ${encodeURIComponent(catatan||'-')}%0AFoto dipilih: ${foto?'Ya, akan saya lampirkan di chat WhatsApp':'Belum'}`;window.open('https://wa.me/628214310995?text='+msg,'_blank','noopener')});
+document.getElementById('year').textContent=new Date().getFullYear();
 </script>
-</body>
-</html>
+</body></html>
