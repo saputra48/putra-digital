@@ -23,9 +23,32 @@ footer{background:#041126;color:#c8d9ef;padding:34px 0}.foot{display:flex;justif
 @media(max-width:760px){nav{display:none}.hero{padding:58px 0 65px}.hero-grid{grid-template-columns:1fr;gap:30px}.showcase{max-width:520px}.cards,.samples{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}form{grid-template-columns:1fr}.full{grid-column:auto}section{padding:58px 0}}
 @media(max-width:480px){.cards,.samples,.steps{grid-template-columns:1fr}.hero h1{font-size:2.75rem}.visual{height:170px}.showcase{padding:11px}.showcase-inner{padding:13px}.formbox{padding:18px}.nav{min-height:64px}.nav>.btn{padding:10px 12px;font-size:.86rem}.trustline{gap:9px}.wa-float{right:12px;bottom:12px}}
 </style>
+
+<style>
+.musicbar{background:#102d51;color:white;padding:12px 0;border-bottom:1px solid #3974ad}
+.musicbar .wrap{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.musicbar select,.musicbar button,.trackbtn{border:1px solid #69a9ef;border-radius:9px;padding:8px 12px;background:#123b68;color:white;cursor:pointer}
+.musicbar small{color:#c2dcff}
+.statussteps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0}
+.statusstep{border:1px solid #c7dbf5;background:white;border-radius:14px;padding:14px;text-align:center;color:#52647c}
+.statusstep.active{background:#e4f0ff;border-color:#1677ff;color:#0752b6;font-weight:800}
+.statusstep.done{border-color:#16a36b;color:#087247}
+.trackpanel{background:white;border:1px solid #dce8f7;border-radius:18px;padding:20px}
+.trackpanel input,.trackpanel select{max-width:100%;padding:10px;border:1px solid #b9cce2;border-radius:8px}
+.trackbtn{background:#1268ee;margin:4px 0}
+@media(max-width:600px){.statussteps{gap:5px}.statusstep{padding:8px 3px;font-size:.8rem}}
+</style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#">PUTRA <span>DIGITAL</span></a><nav><a href="#layanan">Layanan</a><a href="#galeri">Galeri</a><a href="#harga">Harga</a><a href="#cara">Cara Pesan</a><a href="#pesan">Kontak</a></nav><a class="btn" href="#pesan">Pesan Edit Foto</a></div></header>
+<header><div class="wrap nav"><a class="brand" href="#">PUTRA <span>DIGITAL</span></a><nav><a href="#layanan">Layanan</a><a href="#galeri">Galeri</a><a href="#harga">Harga</a><a href="#cara">Cara Pesan</a><a href="#status">Status</a><a href="#pesan">Kontak</a></nav><a class="btn" href="#pesan">Pesan Edit Foto</a></div></header>
+
+<div class="musicbar"><div class="wrap">
+<strong>♫ Musik JKT48</strong>
+<select id="musicSelect" aria-label="Pilih lagu"><option value="0">Heavy Rotation</option><option value="1">Kimi no Koto ga Suki Dakara</option><option value="2">Ponytail to Shushu</option><option value="3">RIVER</option></select>
+<button id="musicPlay" type="button">▶ Putar</button><button id="musicNext" type="button">⏭ Berikutnya</button>
+<small id="musicNote">Tambahkan file audio berizin ke folder music.</small>
+<audio id="musicAudio" preload="none"></audio>
+</div></div>
 <main>
 <section class="hero"><div class="wrap hero-grid"><div><div class="eyebrow">PHOTO EDITING STUDIO • CEPAT • PRAKTIS</div><h1>Bikin fotomu jadi <span>lebih menarik.</span></h1><p>Butuh foto lebih jernih, background rapi, atau desain yang menarik? PUTRA DIGITAL siap membantu kebutuhan edit fotomu.</p><div class="actions"><a class="btn light" href="#pesan">Mulai Pesan →</a><a class="btn ghost" href="#layanan">Lihat Layanan</a><a class="btn green" href="https://whatsapp.com/channel/0029Vb9O1qUFCCoMgQCDmm1U" target="_blank" rel="noopener">Ikuti Saluran WhatsApp</a></div><div class="trustline"><span>Pesan praktis</span><span>Konfirmasi harga dahulu</span><span>Via WhatsApp</span></div></div><div class="showcase"><div class="showcase-inner"><div class="showcase-head"><span>PHOTO EDITING</span><span>PUTRA DIGITAL</span></div><div class="showcase-grid"><div class="visual"><b>EDIT FOTO</b></div><div class="visual alt"><b>HASIL RAPI</b></div></div><small>Ilustrasi tampilan layanan, bukan hasil pelanggan.</small></div></div></div></section>
 <section id="layanan"><div class="wrap"><div class="section-head"><div class="kicker">Layanan kami</div><h2>Edit sesuai kebutuhanmu</h2><p>Pilih layanan yang kamu perlukan. Kirim foto dan jelaskan hasil yang diinginkan.</p></div><div class="cards">
@@ -71,6 +94,18 @@ footer{background:#041126;color:#c8d9ef;padding:34px 0}.foot{display:flex;justif
 <details><summary>Apakah foto langsung terkirim dari formulir?</summary><p>Tidak. Website hanya menampilkan pratinjau foto di perangkatmu. Kamu perlu melampirkannya sendiri di chat WhatsApp.</p></details>
 <details><summary>Apakah bisa meminta revisi?</summary><p>Ketentuan revisi perlu disepakati terlebih dahulu melalui WhatsApp sebelum pesanan dikerjakan.</p></details>
 </div></div></section>
+
+<section id="status"><div class="wrap">
+<div class="section-head"><div class="kicker">Pelacakan pesanan • Demo</div><h2>Status pesanan</h2><p>Contoh alur pesanan. Data demo tersimpan di browser ini saja, bukan sistem pesanan nyata.</p></div>
+<div class="trackpanel">
+<label for="trackId">Nomor pesanan</label><br><input id="trackId" placeholder="Contoh: PD-DEMO" value="PD-DEMO"><button class="trackbtn" id="trackCheck">Cek status</button>
+<div id="trackInfo" role="status">Pesanan contoh: PD-DEMO</div>
+<div class="statussteps" id="steps"><div class="statusstep active">1. Pesanan masuk</div><div class="statusstep">2. Sedang diproses</div><div class="statusstep">3. Selesai</div></div>
+<details><summary>Panel admin demo</summary><p>Simulasi saja; panel ini tidak memiliki autentikasi dan tidak boleh dipakai untuk pesanan sungguhan.</p>
+<label for="adminId">Nomor pesanan</label><br><input id="adminId" value="PD-DEMO">
+<label for="adminStatus">Status</label><select id="adminStatus"><option value="0">Pesanan masuk</option><option value="1">Sedang diproses</option><option value="2">Selesai</option></select>
+<button class="trackbtn" id="saveStatus">Simpan status demo</button><p id="adminMsg" role="status"></p></details>
+</div></div></section>
 </main>
 <footer><div class="wrap foot"><div><strong>PUTRA DIGITAL</strong><br><span>Photo Editing Studio • Jasa Edit Foto</span></div><div>WhatsApp: <strong>08214310995</strong><br><a href="https://whatsapp.com/channel/0029Vb9O1qUFCCoMgQCDmm1U" target="_blank" rel="noopener">Ikuti Saluran WhatsApp PUTRA DIGITAL</a><br><span>© <span id="year"></span> PUTRA DIGITAL</span></div></div></footer>
 <a class="wa-float" href="https://wa.me/628214310995?text=Halo%20PUTRA%20DIGITAL%2C%20saya%20ingin%20bertanya%20tentang%20jasa%20edit%20foto." target="_blank" rel="noopener" aria-label="Hubungi PUTRA DIGITAL melalui WhatsApp">WhatsApp</a>
@@ -79,5 +114,29 @@ const fileInput=document.getElementById('foto'),preview=document.getElementById(
 fileInput.addEventListener('change',()=>{const f=fileInput.files[0];if(!f){preview.style.display='none';preview.removeAttribute('src');return;}if(!f.type.startsWith('image/')){fileInput.value='';preview.style.display='none';return;}const reader=new FileReader();reader.onload=()=>{preview.src=reader.result;preview.style.display='block'};reader.readAsDataURL(f)});
 document.getElementById('orderForm').addEventListener('submit',e=>{e.preventDefault();const nama=document.getElementById('nama').value.trim();const layanan=document.getElementById('layananPilih').value;const catatan=document.getElementById('catatan').value.trim();const foto=fileInput.files[0];const msg=`Halo PUTRA DIGITAL, saya ingin memesan jasa edit foto.%0A%0ANama: ${encodeURIComponent(nama)}%0ALayanan: ${encodeURIComponent(layanan)}%0ACatatan: ${encodeURIComponent(catatan||'-')}%0AFoto dipilih: ${foto?'Ya, akan saya lampirkan di chat WhatsApp':'Belum'}`;window.open('https://wa.me/628214310995?text='+msg,'_blank','noopener')});
 document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+
+<script>
+(function(){
+const audio=document.getElementById('musicAudio'), sel=document.getElementById('musicSelect'), play=document.getElementById('musicPlay'), note=document.getElementById('musicNote');
+const tracks=['music/01.mp3','music/02.mp3','music/03.mp3','music/04.mp3'];
+function load(){audio.src=tracks[Number(sel.value)];}
+function start(){audio.play().then(()=>{play.textContent='⏸ Jeda';note.textContent='Sedang diputar';}).catch(()=>{play.textContent='▶ Putar';note.textContent='Audio belum tersedia atau diblokir. Tambahkan file berizin lalu tekan Putar.';});}
+function next(){sel.value=String((Number(sel.value)+1)%tracks.length);load();start();}
+play.onclick=()=>{if(!audio.paused){audio.pause();play.textContent='▶ Putar';}else{if(!audio.getAttribute('src'))load();start();}};
+sel.onchange=()=>{load();start();};document.getElementById('musicNext').onclick=next;audio.onended=next;
+// Browser may block audible autoplay. Retry after the first user interaction.
+load();start();
+document.addEventListener('pointerdown',function retry(e){if(e.target.closest('.musicbar'))return;if(audio.paused){start();}}, {once:true});
+const $=id=>document.getElementById(id), key='putraDigitalDemoOrders';
+let orders={'PD-DEMO':0};
+try{orders=Object.assign(orders,JSON.parse(localStorage.getItem(key)||'{}'));}catch(e){}
+const names=['Pesanan masuk','Sedang diproses','Selesai'];
+function show(id){const found=Object.prototype.hasOwnProperty.call(orders,id);$('trackInfo').textContent=found?'Pesanan '+id+' — '+names[orders[id]]:'Nomor pesanan demo tidak ditemukan.';
+document.querySelectorAll('#steps .statusstep').forEach((el,i)=>{el.className='statusstep'+(found&&i===orders[id]?' active':found&&i<orders[id]?' done':'');});}
+$('trackCheck').onclick=()=>show($('trackId').value.trim().toUpperCase());
+$('saveStatus').onclick=()=>{const id=$('adminId').value.trim().toUpperCase();if(!/^[A-Z0-9-]{1,40}$/.test(id)){$('adminMsg').textContent='Gunakan 1–40 huruf, angka, atau tanda hubung.';return;}orders[id]=Number($('adminStatus').value);try{localStorage.setItem(key,JSON.stringify(orders));$('adminMsg').textContent='Status demo tersimpan di browser ini.';}catch(e){$('adminMsg').textContent='Penyimpanan browser tidak tersedia; status hanya sementara.';}$('trackId').value=id;show(id);};
+show('PD-DEMO');
+})();
 </script>
 </body></html>
